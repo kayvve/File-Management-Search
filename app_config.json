@@ -1,0 +1,18 @@
+{
+  "disk_mode": "generic",
+  "theme": "dark",
+  "type_visibility": {
+    "dwg": true,
+    "文档类": true,
+    "pdf": true,
+    "ppt": true,
+    "图像类": true,
+    "声音类": true,
+    "影像类": true,
+    "skp": true,
+    "bak": true,
+    "压缩包": true,
+    "安装文件": true,
+    "其它类": true
+  }
+}
